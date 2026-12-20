@@ -1,6 +1,7 @@
 # Import the Bot class from the instabot library
 from instabot import Bot
 
+
 # Create an object of the Bot class
 bot = Bot()
 
